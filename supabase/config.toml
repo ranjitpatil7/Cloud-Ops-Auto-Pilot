@@ -1,0 +1,11 @@
+# Supabase Configuration
+project_id = "cloud-ops-auto-pilot"
+
+[api]
+port = 54321
+
+[db]
+port = 54322
+
+[studio]
+port = 54323

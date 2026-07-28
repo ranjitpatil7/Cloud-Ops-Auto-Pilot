@@ -1,0 +1,20 @@
+{
+  "resources": [
+    {
+      "id": "prod-server-01", 
+      "type": "server", 
+      "region": "us-east-1",
+      "status": "running", 
+      "cpu_usage": "1%", 
+      "last_active": "2025-01-01"
+    },
+    {
+      "id": "backup-bucket-99", 
+      "type": "storage", 
+      "region": "us-west-2",
+      "status": "active",
+      "size_gb": 1000, 
+      "access": "public"
+    }
+  ]
+}
